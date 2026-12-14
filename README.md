@@ -20,9 +20,10 @@ starting points.
 
 **Write a song in Japanese**
 
-> I want a city pop song in Japanese about a taxi driver taking the long
-> way home after her last fare. Give her a low, conversational verse and
-> a soaring chorus with backing vocals. Write the caption and lyrics.
+> I’m writing a city pop song in Japanese with ACE Music V1 Flash.
+> Write a caption and lyrics about a taxi driver taking the long way home
+> after her last fare. Give her a low, conversational verse and a soaring
+> chorus with backing vocals.
 
 **Build an instrumental around a hook**
 
@@ -32,15 +33,17 @@ starting points.
 
 **Turn one line into a duet**
 
-> Build a country duet around “You kept the keys, I kept the car.”
+> How would you prompt ACE Music V1 Flash for a country duet built
+> around the line “You kept the keys, I kept the car”?
 > Let each singer tell a different version of the breakup. Trade lines
 > in the bridge and bring both voices together on the last chorus.
 
 **Reimagine a song from its score**
 
-> I’m using ACE Music’s cover mode with the score of my piano ballad.
-> Keep the melody and chords, but turn it into a dub track with a deep
-> bass line, clipped guitar and a trumpet echoing the vocal phrases.
+> I’m using cover mode in ACE Music V1 Flash with the score of my piano
+> ballad. Write a caption that turns it into a dub track while keeping
+> the melody and chords. I want a deep bass line, clipped guitar and a
+> trumpet echoing the vocal phrases.
 
 ## Browse the examples
 
