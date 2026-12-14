@@ -56,10 +56,23 @@ python3 scripts/examples.py --language en country
 python3 scripts/examples.py --show 001
 ```
 
+## Validate a plan
+
+Check [plan YAML](references/plan.md) offline with Python 3.9+ and PyYAML.
+For a supplied ComfyUI plan, pass the node duration in seconds.
+
+```sh
+python3 scripts/validate_plan.py plan.yaml
+python3 scripts/validate_plan.py --comfy-duration 120 plan.yaml
+```
+
 ## Sources and license
 
 bno84 adapted ACE Music’s [prompting guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/docs/PROMPTING.md),
 [cover guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/docs/COVER.md) and [formatter](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/acemusic/lm/contract.py#L48-L72).
-The skill and helper use [Apache-2.0](LICENSE).
+The validator follows the [ACE Music parser](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/acemusic/lm/contract.py#L132-L199),
+[planning stages](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/acemusic/lm/stages.py#L459-L504)
+and [ComfyUI supplied plans](https://github.com/Comfy-Org/ComfyUI/blob/6fe8a34635f29664a0e2b12cc135c4426fe24dda/comfy/text_encoders/ace_music_flash.py#L295-L312).
+The skill and helpers use [Apache-2.0](LICENSE).
 The [examples](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/acemusic/data/examples.json) are unchanged.
 [Upstream](https://github.com/ACE-Music/ACE-Music-V1-Flash/tree/f2a5da7254dd8721c67af88935448150e75cb853#license) lists no separate license for the lyrics.

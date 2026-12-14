@@ -12,6 +12,10 @@ Return only the requested fields in separate copyable blocks. Put **Caption**
 and **Lyrics** labels outside the blocks. Preserve supplied words and section
 order unless the user asks for changes.
 
+For ACE Music plan YAML, follow [the plan rules](references/plan.md) and
+run `python3 scripts/validate_plan.py` from this directory. For a supplied
+ComfyUI plan, pass `--comfy-duration` with the node duration in seconds.
+
 ## Choose the prompt
 
 | Request | What to write |
