@@ -5,27 +5,11 @@ An [Agent Skill](https://agentskills.io/) for writing and revising
 captions and lyrics. It helps with vocal delivery, section cues, instrumental
 arrangements and prompt length. It runs offline and generates no audio.
 
-## Install from a local checkout
-
-Run one of these commands from the repository root. Choose a destination
-that does not already contain a skill with this name.
-
-### Codex
+## Install
 
 ```sh
-mkdir -p ~/.agents/skills
-ln -s "$PWD" ~/.agents/skills/ace-music-v1-flash-prompt
+npx skills add bno84/ace-music-v1-flash-prompt
 ```
-
-### Claude Code
-
-```sh
-mkdir -p ~/.claude/skills
-ln -s "$PWD" ~/.claude/skills/ace-music-v1-flash-prompt
-```
-
-For a project install, use the project's `.agents/skills` or `.claude/skills`
-directory instead. Keep the checkout in place while the link is in use.
 
 ## Try it
 
