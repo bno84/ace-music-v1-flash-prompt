@@ -15,12 +15,32 @@ npx skills add bno84/ace-music-v1-flash-prompt
 
 ## Try it
 
-Invoke `$ace-music-v1-flash-prompt` in Codex or
-`/ace-music-v1-flash-prompt` in Claude Code with a request like this one.
+Ask your favorite agent for an ACE Music V1 Flash prompt. Try one of these
+starting points.
+
+**Write a song in Japanese**
+
+> I want a city pop song in Japanese about a taxi driver taking the long
+> way home after her last fare. Give her a low, conversational verse and
+> a soaring chorus with backing vocals. Write the caption and lyrics.
+
+**Build an instrumental around a hook**
 
 > Write an ACE Music V1 Flash caption for an instrumental soul track.
 > Start with a dry drum break, bring in a baritone sax, then let the organ
 > take over the hook.
+
+**Turn one line into a duet**
+
+> Build a country duet around “You kept the keys, I kept the car.”
+> Let each singer tell a different version of the breakup. Trade lines
+> in the bridge and bring both voices together on the last chorus.
+
+**Reimagine a song from its score**
+
+> I’m using ACE Music’s cover mode with the score of my piano ballad.
+> Keep the melody and chords, but turn it into a dub track with a deep
+> bass line, clipped guitar and a trumpet echoing the vocal phrases.
 
 ## Browse the examples
 
