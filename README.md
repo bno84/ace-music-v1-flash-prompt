@@ -47,9 +47,10 @@ python3 scripts/examples.py --language en country
 python3 scripts/examples.py --show 001
 ```
 
-## Credits and license
+## Sources and license
 
-ACE Music provided the prompting guidance and examples. bno84 adapted the
-guidance into this skill. The instructions and lookup helper use the
-[Apache License 2.0](LICENSE). See [sources and licensing](SOURCES.md)
-for the upstream revision and the scope of licensing for the examples.
+bno84 adapted ACE Music’s [prompting guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/docs/PROMPTING.md),
+[cover guide](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/docs/COVER.md) and [formatter](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/acemusic/lm/contract.py#L48-L72).
+The skill and helper use [Apache-2.0](LICENSE).
+The [examples](https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/f2a5da7254dd8721c67af88935448150e75cb853/acemusic/data/examples.json) are unchanged.
+[Upstream](https://github.com/ACE-Music/ACE-Music-V1-Flash/tree/f2a5da7254dd8721c67af88935448150e75cb853#license) lists no separate license for the lyrics.
