@@ -2,8 +2,10 @@
 
 An [Agent Skill](https://agentskills.io/) for writing and revising
 [ACE Music V1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)
-captions and lyrics. It helps with vocal delivery, section cues, instrumental
-arrangements and prompt length. It runs offline and generates no audio.
+captions and lyrics.
+
+The initial point of this was to bundle up the official guidelines into a skill.
+So changes are minimal from upstream initially, but I will change it as I see fit.
 
 ## Install
 
